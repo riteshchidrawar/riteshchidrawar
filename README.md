@@ -1,17 +1,136 @@
-<h1 align="center">Hi 👋, I'm Ritesh Chidrawar</h1>
-<h3 align="center">Full stack developer.</h3>
+# 👋 Hi, I'm Ritesh Chidrawar
 
-- 🌱 I’m currently learning **Spring boot**
+### 💻 Full Stack Developer | Java | MERN Stack | Spring Boot
 
-- 💬 Ask me about **Full Stack Dev**
-
-- 📫 How to reach me **chidrawarritesh@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ritesh-chidrawar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ritesh-chidrawar" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/leetcode_ritesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode_ritesh" height="30" width="40" /></a>
+<p align="center">
+  <img src="YOUR_BANNER_IMAGE_URL" alt="Ritesh Chidrawar GitHub Banner" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/ritesh-chidrawar">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://www.leetcode.com/leetcode_ritesh">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+  <a href="mailto:chidrawarritesh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🚀 About Me
+
+I'm a Computer Engineering graduate passionate about building scalable web applications and solving real-world problems through technology.
+
+- 🔭 Interested in **Full Stack Development and Backend Engineering**
+- 🌱 Currently learning **Spring Boot and Advanced Java**
+- 💻 Practicing **Data Structures and Algorithms using Java**
+- 🧠 Interested in **System Design, Cloud Computing and Software Development**
+- 💬 Ask me about **MERN Stack, Java, C#, .NET and Full Stack Development**
+- 📫 Reach me at **[chidrawarritesh@gmail.com](mailto:chidrawarritesh@gmail.com)**
+
+---
+
+## 🛠️ Languages and Technologies
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,cs,js,ts" />
+</p>
+
+### 🌐 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,dotnet" />
+</p>
+
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🔧 Tools and Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode" />
+</p>
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| 🎵 Spotify Clone | Music streaming interface with interactive UI | HTML, CSS, JavaScript |
+| 🏨 StayHaven | Hotel and property listing application with user accounts and reviews | Node.js, Express, MongoDB, EJS |
+| 🛒 FinalCall Deals | Platform for buying and selling short-dated FMCG products | React, Node.js, Express, MongoDB |
+
+---
+
+## 🎯 Currently Working On
+
+- 📚 Strengthening Core Java and Advanced Java concepts.
+- 🌱 Learning Spring Boot and REST API development.
+- 🧩 Solving DSA problems on LeetCode.
+- 🏗️ Building scalable backend applications.
+- ☁️ Exploring cloud computing and deployment.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=riteshchidrawar&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riteshchidrawar&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=riteshchidrawar&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
+## 🧩 LeetCode Journey
+
+<p align="center">
+  <a href="https://leetcode.com/leetcode_ritesh/">
+    <img src="https://leetcard.jacoblin.cool/leetcode_ritesh?theme=dark&font=Baloo&ext=heatmap" width="70%" />
+  </a>
+</p>
+
+---
+
+## 🎬 Project Demo
+
+<p align="center">
+  <img src="YOUR_DEMO_GIF_URL" alt="Project Demo GIF" width="80%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/ritesh-chidrawar">
+    <img src="https://img.shields.io/badge/LinkedIn-Ritesh%20Chidrawar-blue?style=flat-square&logo=linkedin" />
+  </a>
+  <a href="https://www.leetcode.com/leetcode_ritesh">
+    <img src="https://img.shields.io/badge/LeetCode-My%20Profile-orange?style=flat-square&logo=leetcode" />
+  </a>
+  <a href="mailto:chidrawarritesh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=flat-square&logo=gmail" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐️ From <a href="https://github.com/riteshchidrawar">Ritesh Chidrawar</a>
+</p>
+
+<p align="center">
+  <i>"Building, learning, and improving one commit at a time."</i>
+</p>

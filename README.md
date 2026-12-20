@@ -126,7 +126,7 @@ I'm a Computer Engineering graduate passionate about building scalable web appli
     <img src="https://img.shields.io/badge/LeetCode-My%20Profile-orange?style=flat-square&logo=leetcode" />
   </a>
   <a href="mailto:chidrawarritesh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
 

@@ -67,13 +67,13 @@ I'm a Computer Engineering graduate passionate about building scalable web appli
 
 ## 📌 Featured Projects
 
-| Project | Description | Technologies |
+<!-- | Project | Description | Technologies |
 |---|---|---|
 | 🎵 Spotify Clone | Music streaming interface with interactive UI | HTML, CSS, JavaScript |
 | 🏨 StayHaven | Hotel and property listing application with user accounts and reviews | Node.js, Express, MongoDB, EJS |
 | 🛒 FinalCall Deals | Platform for buying and selling short-dated FMCG products | React, Node.js, Express, MongoDB |
 
----
+--- -->
 
 ## 🎯 Currently Working On
 
@@ -98,7 +98,7 @@ I'm a Computer Engineering graduate passionate about building scalable web appli
 
 ---
 
-## 🧩 LeetCode Journey
+<!-- ## 🧩 LeetCode Journey
 
 <p align="center">
   <a href="https://leetcode.com/leetcode_ritesh/">
@@ -106,15 +106,15 @@ I'm a Computer Engineering graduate passionate about building scalable web appli
   </a>
 </p>
 
----
+--- -->
 
 <!-- ## 🎬 Project Demo
 
 <p align="center">
   <img src="YOUR_DEMO_GIF_URL" alt="Project Demo GIF" width="80%" />
-</p> -->
+</p>
 
----
+--- -->
 
 ## 🤝 Connect With Me
 

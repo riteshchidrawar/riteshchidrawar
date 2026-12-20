@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github-banner.png"
+  <img src="assets/Ritesh Chidrawar Banner.png"
        width="100%"
        alt="Ritesh Chidrawar | Full Stack Developer"/>
 </p>

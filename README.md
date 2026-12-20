@@ -5,9 +5,9 @@
 </p>
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="YOUR_BANNER_IMAGE_URL" alt="Ritesh Chidrawar GitHub Banner" width="100%" />
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ritesh-chidrawar-a8b8b1272/">

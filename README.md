@@ -1,6 +1,9 @@
 # 👋 Hi, I'm Ritesh Chidrawar
 
+<p align="center">
 ### 💻 Full Stack Developer | Java | MERN Stack | Spring Boot
+</p>
+
 
 <p align="center">
   <img src="YOUR_BANNER_IMAGE_URL" alt="Ritesh Chidrawar GitHub Banner" width="100%" />
